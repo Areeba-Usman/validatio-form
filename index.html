@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="wrapper">
+        <h1>Signup</h1>
+        <form id="signup-form">
+            <div class="incorrect">
+                <label for="firstname-input">
+                    <i class="fa-solid fa-user"></i>
+                </label>
+                <input type="text" name="firstname" id="firstname-input" placeholder="Enter Your Name" required>
+            </div>
+            <div>
+                <label for="email-input">
+                    <i class="fa-solid fa-envelope"></i>
+                </label>
+                <input type="email" name="email" id="email-input" placeholder="Enter Your Email" required>
+            </div>
+            <div>
+                <label for="password-input">
+                    <i class="fa-solid fa-lock"></i>
+                </label>
+                <input type="password" name="password" id="password-input" placeholder="Enter Your Password" required>
+            </div>
+            <div>
+                <label for="repeat-password-input">
+                    <i class="fa-solid fa-lock"></i>
+                </label>
+                <input type="password" name="repeat-password" id="password-input" placeholder="Confirm Password"
+                    required>
+            </div>
+            <button type="submit">Signup</button>
+            <div>
+
+            </div>
+        </form>
+        <p>Already have an account?<a href="login.html" class="p-login">Login</a></p>
+    </div>
+</body>
+<script src="script.js"></script>
+
+</html>
